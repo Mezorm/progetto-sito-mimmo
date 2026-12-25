@@ -24,3 +24,27 @@
 - [ ] Configurazione hosting
 - [ ] Pubblicazione sito
 - [ ] Test finale
+
+## 5. Identità aziendale e branding
+
+- [x] Definizione nome commerciale: Falegnameria Padula
+- [x] Logo aziendale storico identificato
+- [x] Palette cromatica di riferimento:
+  - Verde bosco
+  - Sabbia / avorio
+  - Noce
+  - Carbone
+- [x] Posizionamento: arredamento artigianale di fascia medio-alta
+- [ ] Digitalizzazione del logo originale
+- [ ] Definizione definitiva dei codici HEX
+- [ ] Definizione tipografia aziendale
+- [ ] Definizione identità grafica del sito
+
+## 6. Struttura del sito
+
+- [ ] Homepage
+- [ ] Azienda
+- [ ] Produzione
+- [ ] Realizzazioni
+- [ ] Settori
+- [ ] Contatti
