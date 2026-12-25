@@ -1,0 +1,71 @@
+:root {
+    --verde: #183D36;
+    --sabbia: #E8DFC9;
+    --noce: #72543C;
+    --carbone: #292C29;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--sabbia);
+    color: var(--carbone);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    border-left: 12px solid var(--verde);
+}
+.site-header {
+    background-color: var(--verde);
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.site-header a {
+    color: var(--sabbia);
+    text-decoration: none;
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: bold;
+}
+.hero {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    min-height: 80vh;
+}
+
+.hero-content {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    color: var(--verde);
+    line-height: 1.1;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.hero-image {
+    background-color: var(--noce);
+}
